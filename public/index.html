@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>cut_link — raccourcisseur de liens</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>cut_link</h1>
+    <p class="subtitle">Collez un lien trop long, obtenez un lien court.</p>
+
+    <form id="shorten-form">
+      <input
+        type="url"
+        id="url-input"
+        placeholder="https://www.amazon.fr/tres-long-lien-produit..."
+        required
+      >
+      <input
+        type="text"
+        id="code-input"
+        placeholder="Code personnalisé (optionnel)"
+      >
+      <button type="submit">Raccourcir</button>
+    </form>
+
+    <div id="result" class="result hidden">
+      <a id="short-link" href="#" target="_blank" rel="noopener"></a>
+      <button id="copy-btn" type="button">Copier</button>
+    </div>
+
+    <p id="error" class="error hidden"></p>
+
+    <section class="history">
+      <h2>Liens créés</h2>
+      <ul id="history-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
