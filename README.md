@@ -23,6 +23,22 @@ npm start
 
 Puis ouvrez [http://localhost:3000](http://localhost:3000).
 
+## Lancement avec Docker
+
+```bash
+docker compose up --build
+```
+
+Puis ouvrez [http://localhost:3000](http://localhost:3000). Les liens créés sont conservés
+entre les redémarrages grâce au volume `cut_link_data`.
+
+Sans docker-compose :
+
+```bash
+docker build -t cut_link .
+docker run -p 3000:3000 -v cut_link_data:/app/data cut_link
+```
+
 ## API
 
 - `POST /api/shorten` — body `{ "url": "https://...", "code": "optionnel" }` → `{ shortUrl, code, url }`
