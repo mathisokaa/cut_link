@@ -1,0 +1,11 @@
+services:
+  cut_link:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - cut_link_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  cut_link_data:
